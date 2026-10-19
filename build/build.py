@@ -83,7 +83,7 @@ for k,s in songs.items():
         us,uk=pk[k]; hitp+=1
         if us and not s['us']: s['us']=us
         if uk and not s['uk']: s['uk']=uk
-FIX={('lush life','zaralarsson'):dict(us=75),('stateside','zaralarsson'):dict(us=None),("ain t my fault",'zaralarsson'):dict(us=None),('midnight sun','zaralarsson'):dict(us=None)}
+FIX={('lush life','zaralarsson'):dict(us=75),('stateside','zaralarsson'):dict(us=None),("ain t my fault",'zaralarsson'):dict(us=None)}
 for k,v in FIX.items():
     if k in songs: songs[k].update(v)
 BEN=json.load(open(os.path.join(os.path.dirname(__file__),'bios_en.json')))
